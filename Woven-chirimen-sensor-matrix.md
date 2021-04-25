@@ -22,4 +22,8 @@ When weaving on the loom, the sample will be stiff the warp ends will be comfort
 
 ## Measurements
 
+### Measurement setup
+
+![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_measurement_setups/Sample1_woven.jpg)
+
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample1.jpg)
