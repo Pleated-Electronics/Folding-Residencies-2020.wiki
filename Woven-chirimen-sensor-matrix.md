@@ -21,3 +21,5 @@ Shafts 1-12 use a stitched, triple-layer, 4-end satin weave, which results in a 
 When weaving on the loom, the sample will be stiff the warp ends will be comfortably spaced apart from each other and the sample will lie flat. To finish the cloth and form the pleats, bring a large pot of tap water to 90°C and add 3g of bicarbonate of soda for each litre of water used. Boil the woven cloth at 90°C for three hours, rinsing occasionally to remove the stiff sericin coating from the chirimen. Rinse fully, then boil in a mixture of tap water and handwash detergent for one hour. Rinse once more, then air dry.
 
 ## Measurements
+
+![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample1.jpg)
