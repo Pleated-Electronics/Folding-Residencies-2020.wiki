@@ -1,23 +1,21 @@
 The chirimen sensor matrix is a triple-layer pleated fabric woven on a 24-shaft handloom. Conductive yarn runs vertically and horizontally through the top and bottom layers of the matrix respectively, and they are separated by a layer of piezoresistive yarn. The pleats created by the chirimen and weave structure cause the three layers to nest together without making direct contact when the cloth is in its resting state. When pressure is applied, contact between the top and bottom layers is formed via the piezo-resistive layer.
 
-![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_structure_illustrations/Chirimen%20sensor%20matrix%20-%20technical%20visualisation.jpg)
-
-
-
-## The Material
+###The Material
 Chirimen is a high-twist silk yarn using predominantly in Japanese kimono weaving. It is coated in sericin, which is a protein created by the silkworm and which locks the high twist in place, making the yarn easy to weave with. Once the cloth has been woven, the sericin coating is removed and the twist in the chirimen is released, causing the cloth to pucker and gather, in accordance with the weave structure used.
 
-## The Set-Up
+### The Set-Up
 The warp is threaded in a two-block draft on the loom, where on shafts 1-12 the three layers are woven together as one cloth and on shafts 13-24 the warp is separated into the three layers of the sensor matrix.
 
-## The Warp
+### The Warp
 The top layer of the warp is wound in linen or cotton, with two strands of silver yarn running vertically through the top layer of each pleat. The middle layer consists entirely of piezoresistive yarn, and the bottom layer is wound in linen or cotton.
 
-## The Weft
+### The Weft
 The weft is woven using a combination of S- & Z-twist chirimen. Three rows are woven in S-twist (one row for each of the three layers of the matrix), followed by three rows of Z-twist. This is repeated until you reach the desired location for the sensor matrix connection, and then silver yarn is substituted in place of the chirimen for the bottom layer.
 
-## The Structure
+### The Structure
 Shafts 1-12 use a stitched, triple-layer, 4-end satin weave, which results in a densely-packed single cloth. Shafts 13-24 use a non-stitched, triple-layer 4-end sateen weave, which results in three independent layers of cloth that form a vertical tube as the cloth is woven.
 
-## Finishing
+### Finishing
 When weaving on the loom, the sample will be stiff the warp ends will be comfortably spaced apart from each other and the sample will lie flat. To finish the cloth and form the pleats, bring a large pot of tap water to 90°C and add 3g of bicarbonate of soda for each litre of water used. Boil the woven cloth at 90°C for three hours, rinsing occasionally to remove the stiff sericin coating from the chirimen. Rinse fully, then boil in a mixture of tap water and handwash detergent for one hour. Rinse once more, then air dry.
+
+## Measurements
