@@ -1,7 +1,4 @@
-_This is a proposal for a template._
-
-
-# "Peacock Pleat sensor matrix"
+# Peacock Pleat sensor matrix
 
 ## Description of the sample
 
