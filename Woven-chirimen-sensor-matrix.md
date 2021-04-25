@@ -26,4 +26,6 @@ When weaving on the loom, the sample will be stiff the warp ends will be comfort
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_measurement_setups/Sample1_woven.jpg)
 
+[![Little red riding hood](http://i.imgur.com/7YTMFQp.png)](https://vimeo.com/3514904 "Little red riding hood - Click to Watch!")
+
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample1.jpg)
