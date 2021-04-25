@@ -4,14 +4,14 @@ The chirimen sensor matrix is a triple-layer pleated fabric woven on a 24-shaft 
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_measurement_setups/Sample1_woven.jpg)
 
-_Figure 1: please describe_
+_Figure x: please describe_
 
 
 
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_structure_illustrations/Sample1_woven_matrix.jpg)
 
-_Figure 3: please describe_
+_Figure x: please describe_
 
 ### The Material
 Chirimen is a high-twist silk yarn using predominantly in Japanese kimono weaving. It is coated in sericin, which is a protein created by the silkworm and which locks the high twist in place, making the yarn easy to weave with. Once the cloth has been woven, the sericin coating is removed and the twist in the chirimen is released, causing the cloth to pucker and gather, in accordance with the weave structure used.
