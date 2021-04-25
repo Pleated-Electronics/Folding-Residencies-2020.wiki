@@ -1,3 +1,5 @@
+# Introduction
+
 The chirimen sensor matrix is a triple-layer pleated fabric woven on a 24-shaft handloom. Conductive yarn runs vertically and horizontally through the top and bottom layers of the matrix respectively, and they are separated by a layer of piezoresistive yarn. The pleats created by the chirimen and weave structure cause the three layers to nest together without making direct contact when the cloth is in its resting state. When pressure is applied, contact between the top and bottom layers is formed via the piezo-resistive layer.
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_measurement_setups/Sample1_woven.jpg)
