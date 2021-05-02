@@ -1,29 +1,8 @@
 ## Introduction
 
-### The Material (you can adapt this to your requirements)
-
-### The Set-up (you can adapt this to your requirements)
-
-### The Structure (you can adapt this to your requirements)
-
-### Finishing (you can adapt this to your requirements)
-
-## Measurements
-
-### Measurement set-up
-
-## Results
-
-## Discussion
-
-
-
-## Description of the sample
-
 This sensor matrix with variable electrical resistance uses a Peacock Pleat and layering/assembly and bonding techniques to combine fabric substrates with conductive (Shieldex® Techniktex P130+B) and resistive (EeonTex™ LTT-SLPA) materials.
 A matrix of conductive material is bonded on two separate layers. A third layer of resistive material is sandwiched between them and the three layers are pleated as one piece.
-
-Dimensions of each layer: 90 x 150mm
+Each layer has dimensions of 90 x 150mm.
 
 ### Process
 
@@ -41,3 +20,23 @@ Step 3: Steaming of the sample
 Once the layers are introduced into the mould and secured (string can be used to hold the fabric and mould in place) the piece is wrapped in cotton cloth and steamed for 30 minutes at 125°C.
 Once removed from the steamer, allow the sample to cool down before taking it out of the mould.
 The folds should hold the three layers together, enabling the functionality of the sensor matrix.
+
+
+
+## Measurements
+
+
+### Measurement set-up
+
+
+## Results
+
+## Discussion
+
+
+
+## Description of the sample
+
+
+
+
