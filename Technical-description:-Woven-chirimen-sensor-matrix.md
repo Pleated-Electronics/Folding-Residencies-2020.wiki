@@ -51,7 +51,15 @@ _Figure 8: Chirimen sensor matrices being added to the finishing bath_
 
 ### Measurement setup
 
-_describe setup and experiment_
+The chirimen sensor matrix was connected to six connection points along the top layer and six connection points along the bottom layer, allowing for a total of 36 sensors to be tested simultaneously. Each top layer connection was fed into a separate digital pin of an Arduino Uno, and each bottom layer connection was fed into a separate analogue pin. 
+
+The sensor matrix was then pressed in multiple locations and stroked to test its sensitivity and to determine both the individual and collective responses of the connected 36 sensors.
+
+Figure 9: please describe
+Testing the chirimen sensor matrix
+
+Figure 10: please describe
+Static results from testing the chirimen sensor matrix
 
 [![Sample 1, woven](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample1_woven_snapshot.jpg)](https://vimeo.com/manage/videos/541209759 "Sample 1 - Click to Watch!")
 
