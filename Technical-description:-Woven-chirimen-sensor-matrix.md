@@ -4,24 +4,25 @@ The chirimen sensor matrix is a triple-layer pleated fabric woven on a 24-shaft 
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_measurement_setups/Sample1_woven.jpg)
 
-_Figure x: please describe_
+_Figure 1: A completed woven chirimen sensor matrix_
 
 
 
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_structure_illustrations/Sample1_woven_matrix.jpg)
 
-_Figure x: please describe_
+_Figure 2: Vizualisation of the sensor layout within the chirimen sensor matrix_
 
 ### The Material
 Chirimen is a high-twist silk yarn using predominantly in Japanese kimono weaving. It is coated in sericin, which is a protein created by the silkworm and which locks the high twist in place, making the yarn easy to weave with. Once the cloth has been woven, the sericin coating is removed and the twist in the chirimen is released, causing the cloth to pucker and gather, in accordance with the weave structure used.
 
-_add images, add resources??_
+_Figure 3: The materials for a chirimen sensor matrix (from left to right: overlocking thread or linen, Nm piezoresistive yarn, silver yarn, chirimen “S” twist, chirimen “Z” twist)_
 
 ### The Set-Up
 The warp is threaded in a two-block draft on the loom, where on shafts 1-12 the three layers are woven together as one cloth and on shafts 13-24 the warp is separated into the three layers of the sensor matrix.
 
-_add images??_
+_Figure 4: The threading plan for a woven chirimen sensor matrix_
+_Figure 5: The lifting plan for a woven chirimen sensor matrix_
 
 ### The Warp
 The top layer of the warp is wound in linen or cotton, with two strands of silver yarn running vertically through the top layer of each pleat. The middle layer consists entirely of piezoresistive yarn, and the bottom layer is wound in linen or cotton.
@@ -36,12 +37,15 @@ Shafts 1-12 use a stitched, triple-layer, 4-end satin weave, which results in a 
 
 ![technical illustration of woven structure](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_structure_illustrations/Chirimen%20sensor%20matrix%20-%20technical%20visualisation.jpg)
 
-_Figure x: please describe_
+_Figure 6: Visualisation of the three layers of the chirimen sensor matrix_
 
 ### Finishing
 When weaving on the loom, the sample will be stiff the warp ends will be comfortably spaced apart from each other and the sample will lie flat. To finish the cloth and form the pleats, bring a large pot of tap water to 90°C and add 3g of bicarbonate of soda for each litre of water used. Boil the woven cloth at 90°C for three hours, rinsing occasionally to remove the stiff sericin coating from the chirimen. Rinse fully, then boil in a mixture of tap water and handwash detergent for one hour. Rinse once more, then air dry.
 
-_are there any images that can be added?_
+_Figure 7: Chirimen sensor matrices before being contact with the finishing bath (above) and after (below)_
+
+Video
+_Figure 8: Chirimen sensor matrices being added to the finishing bath_
 
 ## Measurements
 
