@@ -5,3 +5,12 @@ Folds in knitted fabrics are often used to achieve solutions for fully-fashioned
 ### The Structure
 
 Embedding a sensing element on the fold lines of this structure is achieved by using the same knitting techniques. I present a pressure sensor knitted with two types of conductive yarn: a highly conductive silver coated yarn acting as electrodes, and a piezoresistive yarn made with stainless steel. The silver yarn is knitted as single stitches on the front side, followed by the piezoresistive yarn integrated as double sided tuck stitches, and completed by another course of silver yarn on the back side, illustrated in Figure Xa. This three layer pressure sensor appears as one optical course with the piezoresistive layer sandwiched between the conductive layers.
+
+
+## Measurements
+
+### Measurement set-up
+
+## Results
+
+## Discussion
