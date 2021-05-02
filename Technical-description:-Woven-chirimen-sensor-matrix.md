@@ -24,9 +24,11 @@ _Figure 3: The materials for a chirimen sensor matrix (from left to right: overl
 The warp is threaded in a two-block draft on the loom, where on shafts 1-12 the three layers are woven together as one cloth and on shafts 13-24 the warp is separated into the three layers of the sensor matrix.
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_woven_fig4.jpg)
+
 _Figure 4: The threading plan for a woven chirimen sensor matrix_
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_woven_fig5.jpg)
+
 _Figure 5: The lifting plan for a woven chirimen sensor matrix_
 
 ### The Warp
@@ -43,15 +45,18 @@ Shafts 1-12 use a stitched, triple-layer, 4-end satin weave, which results in a 
 ![technical illustration of woven structure](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_structure_illustrations/Chirimen%20sensor%20matrix%20-%20technical%20visualisation.jpg)
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_woven_fig6.jpg)
+
 _Figure 6: Visualisation of the three layers of the chirimen sensor matrix_
 
 ### Finishing
 When weaving on the loom, the sample will be stiff the warp ends will be comfortably spaced apart from each other and the sample will lie flat. To finish the cloth and form the pleats, bring a large pot of tap water to 90°C and add 3g of bicarbonate of soda for each litre of water used. Boil the woven cloth at 90°C for three hours, rinsing occasionally to remove the stiff sericin coating from the chirimen. Rinse fully, then boil in a mixture of tap water and handwash detergent for one hour. Rinse once more, then air dry.
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_woven_fig7.jpg)
+
 _Figure 7: Chirimen sensor matrices before being contact with the finishing bath (above) and after (below)_
 
 Video
+
 _Figure 8: Chirimen sensor matrices being added to the finishing bath_
 
 ## Measurements
