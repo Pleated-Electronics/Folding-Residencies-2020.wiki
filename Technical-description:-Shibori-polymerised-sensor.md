@@ -1,12 +1,14 @@
 ## Introduction
 
+In-situ polymerization [14] is a Do-It-Yourself technique with which textiles and porous materials are made piezoresistive through a chemical process. It was developed by reverse-engineering a commercial piezoresistive sheet material and opened up new opportunities for designers to explore e-textile functionality and aesthetics at low cost. As the technique is similar to fabric dyeing, I explored how the textile process of shibori can be used to create piezoresistive patterns as a result of folding.
+
 ### The Material (you can adapt this to your requirements)
 
 ### The Set-up (you can adapt this to your requirements)
 
-### The Structure (you can adapt this to your requirements)
+### The Process (you can adapt this to your requirements)
 
-### Finishing (you can adapt this to your requirements)
+For the first sample I used Arashi-shibori, which is a shaped-resist dyeing technique. Readjusting it to my purpose, I created a pattern by tying a fabric around a pole and submerging and processing the sample in a polymerization bath. Areas unprotected by the ties were polymerized and became piezoresistive (see Fig 5a).
 
 ## Measurements
 
