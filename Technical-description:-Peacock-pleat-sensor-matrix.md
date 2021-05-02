@@ -4,7 +4,7 @@ This sensor matrix with variable electrical resistance uses a Peacock Pleat and 
 A matrix of conductive material is bonded on two separate layers. A third layer of resistive material is sandwiched between them and the three layers are pleated as one piece.
 Each layer has dimensions of 90 x 150mm.
 
-![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_woven_fig1.jpg)
+![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_pleated_fig1.jpg)
 
 _Figure 1: Pleated peacock pressure sensor matrix, 90 x 150mm (unfolded)_
 
