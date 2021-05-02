@@ -56,8 +56,4 @@ _Figure x: Testing the peacock pleated sensor matrix_
 
 
 
-## Description of the sample
-
-
-
 
