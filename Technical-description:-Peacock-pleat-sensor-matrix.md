@@ -42,6 +42,13 @@ The folds should hold the three layers together, enabling the functionality of t
 
 ### Measurement set-up
 
+![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/videos_measurements/videos_measurements_snapshots/sample2_pleated_snapshot.jpg)
+
+_Figure x: Testing the peacock pleated sensor matrix_
+
+
+
+
 
 ## Results
 
