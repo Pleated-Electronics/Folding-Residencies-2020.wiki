@@ -8,7 +8,17 @@ Each layer has dimensions of 90 x 150mm.
 
 _Figure 1: Pleated peacock pressure sensor matrix, 90 x 150mm (unfolded)_
 
+_Figure 2: Vizualisation of the sensor layout within the pleated sensor matrix_
+
+### The Materials
+
+_Figure 3: Berit adds_
+
 ### Process
+
+![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_pleated_fig4.jpg)
+
+_Figure 4: Steps of pleating_
 
 Step 1: Conductive matrix positioning
 Stripes of conductive material (Shieldex® Techniktex P130+B) are bonded vertically  on one layer of paper silk and horizontally on another.The bonding agent (bondaweb) is first applied to the conductive strips which are then placed on each of the silk layers for 30 seconds at 180°C in a heat press.
