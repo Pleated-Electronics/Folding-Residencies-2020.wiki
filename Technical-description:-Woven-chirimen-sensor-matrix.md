@@ -69,7 +69,7 @@ The sensor matrix was then pressed in multiple locations and stroked to test its
 
 [![Sample 1, woven](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample1_woven_snapshot.jpg)](https://vimeo.com/manage/videos/541209759 "Sample 1 - Click to Watch!")
 
-Figure 9: Testing the chirimen sensor matrix
+Figure 9: Testing the chirimen sensor matrix (click image to access video)
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample1.jpg)
 
