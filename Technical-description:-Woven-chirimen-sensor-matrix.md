@@ -55,7 +55,7 @@ When weaving on the loom, the sample will be stiff the warp ends will be comfort
 
 _Figure 7: Chirimen sensor matrices before being contact with the finishing bath (above) and after (below)_
 
-[![Sample 1, cooking](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample1_woven_fig8.jpg)](https://vimeo.com/544552781 "Sample 1 - Click to Watch!")
+[![Sample 1, cooking](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_woven_fig8.jpg)](https://vimeo.com/544552781 "Sample 1 - Click to Watch!")
 
 _Figure 8: Chirimen sensor matrices being added to the finishing bath_
 
