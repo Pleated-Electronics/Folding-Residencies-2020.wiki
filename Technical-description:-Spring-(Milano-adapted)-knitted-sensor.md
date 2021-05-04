@@ -18,4 +18,8 @@ Embedding a sensing element on the fold lines of this structure is achieved by u
 
 ## Results
 
+![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample3.jpg)
+
+Figure 10: Static results from testing the knitted sensor.
+
 ## Discussion
