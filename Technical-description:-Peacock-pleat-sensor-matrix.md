@@ -48,9 +48,11 @@ _Figure x: Testing the peacock pleated sensor matrix_
 
 
 
-
-
 ## Results
+
+![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample2.jpg)
+
+Figure 10: Static results from testing the chirimen sensor matrix
 
 ## Discussion
 
