@@ -16,6 +16,10 @@ Embedding a sensing element on the fold lines of this structure is achieved by u
 
 ### Measurement set-up
 
+[![Sample 3, knitted](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample3_knitted_snapshot.jpg)](https://vimeo.com/544970947?from=outro-local "Sample 3 - Click to Watch!")
+
+Figure 9: Testing the knitted stretch sensor (click image to access video)
+
 ## Results
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample3.jpg)
