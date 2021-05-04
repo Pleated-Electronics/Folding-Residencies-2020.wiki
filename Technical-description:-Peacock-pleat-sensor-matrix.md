@@ -49,7 +49,7 @@ The folds should hold the three layers together, enabling the functionality of t
 
 Figure 9: Testing the pleated sensor matrix (click image to access video)
 
-
+To gain an initial understanding of the functionality of the pleated sensor matrix, the nine pressure points were connected to an Arduino Uno microcontroller using a matrix circuit (see https://www.kobakant.at/DIY/?p=7943). To activate pressure reading, the sample was pulled out and pushed back three times, focusing one move on the top, one in the middle, and one on the bottom. This is shown in the Figure 9. Difference in pressure (and therefore electrical resistance) was recorded as raw data coming from the analog pins of the microcontroller, varying in numbers between 0 and 1023. As the aim of this measurement was to gain a first understanding, no further circuit modification or data processing was done.
 
 ## Results
 
