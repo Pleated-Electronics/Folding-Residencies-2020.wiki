@@ -55,7 +55,7 @@ To gain an initial understanding of the functionality of the pleated sensor matr
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample2.jpg)
 
-Figure 10: Static results from testing the chirimen sensor matrix
+Figure 10: Static results from testing the pleated sensor matrix
 
 ## Discussion
 
