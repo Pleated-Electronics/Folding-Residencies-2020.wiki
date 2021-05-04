@@ -18,6 +18,10 @@ For the first sample I used Arashi-shibori, which is a shaped-resist dyeing tech
 
 ### Measurement set-up
 
+[![Sample 4, polymerised](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample4_polymerised_snapshot.jpg)](https://vimeo.com/manage/videos/544970716 "Sample 4 - Click to Watch!")
+
+Figure 9: Testing the polymerised sensor(click image to access video)
+
 ## Results
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample4.jpg)
