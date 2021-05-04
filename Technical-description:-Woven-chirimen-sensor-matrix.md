@@ -63,9 +63,9 @@ _Figure 8: Chirimen sensor matrices being added to the finishing bath_
 
 ### Measurement setup
 
-The chirimen sensor matrix was connected to six connection points along the top layer and six connection points along the bottom layer, allowing for a total of 36 sensors to be tested simultaneously. Each top layer connection was fed into a separate digital pin of an Arduino Uno, and each bottom layer connection was fed into a separate analogue pin. 
+The chirimen sensor matrix was connected to six connection points along the top layer and six connection points along the bottom layer, allowing for a total of 36 sensors to be tested simultaneously. Each top layer connection was fed into a separate digital pin of an Arduino Uno, and each bottom layer connection was fed into a separate analogue pin [add reference to KOBAKANT].
 
-The sensor matrix was then pressed in multiple locations and stroked to test its sensitivity and to determine both the individual and collective responses of the connected 36 sensors.
+To gain an initial understanding of the general performance of the sample and to determine the collective responses of the connected 36 sensors, the sensor matrix was pressed with one finger in three points, diagonally crossing the sample (see Fig.9).
 
 [![Sample 1, woven](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample1_woven_snapshot.jpg)](https://vimeo.com/manage/videos/541209759 "Sample 1 - Click to Watch!")
 
@@ -75,10 +75,14 @@ Figure 9: Testing the chirimen sensor matrix (click image to access video)
 
 Figure 10: Static results from testing the chirimen sensor matrix
 
-### Results
+### Results and Discussion
 
-_describe results from measurements as trends_
-_how many sensors worked, how many didn't, and why_
+All three pressure points are distinguishable, as seen in Figure 10.
+
+Pressure point 1 activated sensors **x, x, x, and x**. Pressure point 2 activated sensors **x, x, x,** and pressure point 3 activated sensors **x, x, x. **
+The measurements (at this point) can only indicate trends, as the inherently varying differences in electrical resistance of the textile were not compensated with hardware or data processing.
+
+There are a number of sensors not reacting at all, notably close to the edges and corners of the sample. This may be attributed to the small size of the textile swatch and resulting inconsistencies in the finishing process. Other sensors did not react with sufficient difference in R. This may be resolved by changing the second (constant) resistor value in the voltage divider circuit.
 
 ### Discussion
 
