@@ -39,15 +39,19 @@ _Step 5: Measure the material and... repeat_
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample4_polymerised_fig3.jpg)
 
-_Figure 3: Measuring polymerized paper-silk after first process_
+_Figure 3: Measuring polymerized paper-silk after first (11.5 MOhms) and second processes (from 414 to 210 kOhms)_
 
 It was mandatory to proceed to various resistance measurements over the process of making to keep track of the progression.
 I got convinced that this material is not the easiest and most predictable to polymerized. Due to the high resistance displayed after polymerizing once, I decided to repeat this process a second time. This allowed for the materials to display resistance in ranges of kOhms, more interesting for pressure sensors than MOhms (often gathering more electrical noise with an unstable behavior). 
 
 ### On the process of Arashi-shibori
 
+![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample4_polymerised_fig4.jpg)
 
-For the first sample I used Arashi-shibori, which is a shaped-resist dyeing technique. Readjusting it to my purpose, I created a pattern by tying a fabric around a pole and submerging and processing the sample in a polymerization bath. Areas unprotected by the ties were polymerized and became piezoresistive (see Fig 5a).
+_Figure 4: Process for Arashi-shibori (placing fabric on pole, tying up with cotton thread, unraveling the tye)
+
+To create the fold pattern I used Arashi-shibori, which is originally considered a shaped-resist dyeing technique. According to the technique, I created a textured pattern by tying a fabric around a pole and steaming it for about 15 minutes. 
+
 
 ## Measurements
 
