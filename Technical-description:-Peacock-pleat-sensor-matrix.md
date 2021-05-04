@@ -39,6 +39,11 @@ The folds should hold the three layers together, enabling the functionality of t
 
 ## Measurements
 
+[![Sample 1, woven](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample2_pleated_snapshot.jpg)](https://vimeo.com/manage/videos/544970536 "Sample 2 - Click to Watch!")
+
+Figure 9: Testing the chirimen sensor matrix (click image to access video)
+
+
 
 ### Measurement set-up
 
