@@ -77,7 +77,7 @@ Figure 10: Static results from testing the chirimen sensor matrix
 
 ### Results and Discussion
 
-All three pressure points are distinguishable, as seen in Figure 10.
+All three pressure points are distinguishable, as seen in Figure 10. (are they??? give more info...)
 
 Pressure point 1 activated sensors **x, x, x, and x**. Pressure point 2 activated sensors **x, x, x,** and pressure point 3 activated sensors **x, x, x. **
 The measurements (at this point) can only indicate trends, as the inherently varying differences in electrical resistance of the textile were not compensated with hardware or data processing.
