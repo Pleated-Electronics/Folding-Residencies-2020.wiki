@@ -16,4 +16,8 @@ For the first sample I used Arashi-shibori, which is a shaped-resist dyeing tech
 
 ## Results
 
+![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample2.jpg)
+
+Figure 10: Electrical resistance results over time
+
 ## Discussion
