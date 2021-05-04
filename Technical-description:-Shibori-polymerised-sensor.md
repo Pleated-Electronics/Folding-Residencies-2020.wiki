@@ -15,6 +15,7 @@ Some shibori tying techniques can be used to create textured surfaces on silk an
 ### On the process of in-situ polymerization
 
 _Step 1: Prepare Silk_
+
 Note that in order to make sure in-situ polymerization can happen on paper-silk, the fabric has been pre-washed with a 15 minutes programme and silk specific soap in a washing machine. It appeared to be necessary after an earlier failure, though I remain unsure whether it's about machine oil, grease or the sericin on the silk threads. I regret the fact that washing this material makes it come out a bit softer than before, but it was beneficial for polymerizing.
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample4_polymerised_fig2.jpg)
@@ -25,13 +26,16 @@ A larger piece of paper-silk has been processed with an ice-making machine conta
 In order to keep the material under water (so to prevent it from floating), it was loosely tightened up to the rotating pole with a thin cotton thread. The whole is soaked in water before any other ingredient is added for a few minutes (enough for the silk to be homogeneously wet). 
 
 _Step 2: Add Pyrrole (monomer)_
+
 While the pole rotated, I carefully added 5mL with a syringe and left it for about 15 minutes.
 In the mean time I prepared the second component, Iron (III) Chloride, as it needs to be reduced in powder (and is often in the form of larger crystals).
 
 _Step 3: Add Iron (III) Chloride (oxydizing agent)_
+
 I measured 10g of the powder, poured it directly into the mixture and let the machine stir for another 60minutes.
 
 _Step 4: Finish_
+
 I removed the fabric and thoroughly rinsed it until water was clear.
 I stored the water in a large bucket and later filtered it to prevent residues from going into the water system. 
 
@@ -48,7 +52,7 @@ I got convinced that this material is not the easiest and most predictable to po
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample4_polymerised_fig4.jpg)
 
-_Figure 4: Process for Arashi-shibori (placing fabric on pole, tying up with cotton thread, unraveling the tye)
+_Figure 4: Process for Arashi-shibori (placing fabric on pole, tying up with cotton thread, unraveling the tye)_
 
 To create the fold pattern I used Arashi-shibori, which is originally considered a shaped-resist dyeing technique. According to the technique, I created a textured pattern by tying a fabric around a pole and steaming it for about 15 minutes. 
 
