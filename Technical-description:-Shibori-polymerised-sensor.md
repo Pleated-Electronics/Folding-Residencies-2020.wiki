@@ -26,6 +26,6 @@ Figure 9: Testing the polymerised sensor(click image to access video)
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample4.jpg)
 
-Figure 10: Electrical resistance results over time
+Figure 10: Electrical resistance results over time (@berit: this is not the correct plot - to change)
 
 ## Discussion
