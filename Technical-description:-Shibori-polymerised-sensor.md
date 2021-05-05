@@ -60,7 +60,7 @@ For measuring the changes in R, two probes were attached to the sample approxima
 
 Figure 9: Testing the polymerised sensor (click image to access video)
 
-## Results and discussion
+## Results
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample4.jpg)
 
