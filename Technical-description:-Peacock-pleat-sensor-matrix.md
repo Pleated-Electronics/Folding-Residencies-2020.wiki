@@ -14,6 +14,8 @@ _Figure 2: Vizualisation of the sensor layout within the pleated sensor matrix_
 
 ### The Materials
 
+[Shieldex® Techniktex P130+B](https://statex.de/wp-content/uploads/2020/03/ShieldexTechniktexP130B_V.10.pdf) was used for the electrodes on the top and bottom layer. [EeonTex™ LTT-SLPA](https://www.digikey.be/htmldatasheets/production/2077018/0/0/1/eeontex-ltt-slpa.html) was used for the piezoresistive middle layer.
+
 _Figure 3: Berit adds_
 
 ### Process
