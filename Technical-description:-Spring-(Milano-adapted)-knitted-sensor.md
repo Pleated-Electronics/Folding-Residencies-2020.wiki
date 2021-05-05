@@ -28,10 +28,10 @@ Figure 9: Testing the knitted stretch sensor (click image to access video)
 
 ## Results
 
+The results shown in Figure 10 clearly demonstrate the change in resistance over the three movement stages. Flattening and stretching the sample decreases R. For the change from non-stretching to stretching a progressive change of resistance can also be observed, indicating that more intermediate steps of resistance are measurable. From stretched to non-stretched state however, these progressive changes do not occur. We attribute this to the mechanical properties of this knitted structure, which takes a while to retract and therefore does not pick up the expected resistance change in this experiment. To change this effect, the sample could be moved at a slower pace during measurement.
+
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample3.jpg)
 
 Figure 10: Static results from testing the knitted sensor.
 
-Figure 10 clearly demonstrates the change in resistance over the three movement stages. Flattening and stretching the sample decreases R. For the change from non-stretching to stretching a progressive change of resistance can also be observed, indicating that more intermediate steps of resistance are measurable. From stretched to non-stretched state however, these progressive changes do not occur. We attribute this to the mechanical properties of this knitted structure, which takes a while to retract and therefore does not pick up the expected resistance change in this experiment. To change this effect, the sample could be moved at a slower pace during measurement.
 
-## Discussion
