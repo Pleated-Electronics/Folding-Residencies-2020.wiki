@@ -54,6 +54,8 @@ To create the fold pattern I used the technique of Arashi-shibori, which is a sh
 
 ### Measurement set-up
 
+For measuring the changesin R, two probes were attached to the sample approximately 15cm apart.
+
 [![Sample 4, polymerised](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample4_polymerised_snapshot.jpg)](https://vimeo.com/manage/videos/544970716 "Sample 4 - Click to Watch!")
 
 Figure 9: Testing the polymerised sensor(click image to access video)
