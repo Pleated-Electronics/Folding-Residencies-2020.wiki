@@ -4,7 +4,7 @@ Folds in knitted fabrics are often used to achieve solutions for fully-fashioned
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_knitted_fig1.jpg)
 
-_Figure 1: A folded knitted stretch sensor_
+_Figure 1: A folded knitted stretch sensor (unit of length: cm)_
 
 
 ### The Structure
