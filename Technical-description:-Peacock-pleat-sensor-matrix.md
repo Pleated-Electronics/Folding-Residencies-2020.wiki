@@ -1,7 +1,7 @@
 ## Introduction
 
-This sensor matrix with variable electrical resistance uses a Peacock Pleat and layering/assembly and bonding techniques to combine fabric substrates with conductive (Shieldex® Techniktex P130+B) and resistive (EeonTex™ LTT-SLPA) materials.
-A matrix of conductive material is bonded on two separate layers. A third layer of resistive material is sandwiched between them and the three layers are pleated as one piece.
+This sensor matrix with variable electrical resistance uses a Peacock Pleat and layering/assembly and bonding techniques to combine fabric substrates with conductive and piezoresistive materials.
+A matrix of conductive material is bonded on two separate layers. A third layer of piezoresistive material is sandwiched between them and the three layers are pleated as one piece.
 Each layer has dimensions of 90 x 150mm.
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_pleated_fig1.jpg)
