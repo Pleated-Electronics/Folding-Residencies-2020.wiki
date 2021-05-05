@@ -14,7 +14,7 @@ Some shibori tying techniques can be used to create textured surfaces on silk an
 
 ### On the process of in-situ polymerization
 
-_Step 1: Prepare silk_
+**Step 1: Prepare silk**
 
 The silk organza was pre-washed in a 15 minutes programme and silk specific soap in a washing machine, to wash out residues of grease. The washing softened the fabric and prepared for a better uptake of the polymerization process. The silk was then subsequently submerged in water for a few minutes.
 
@@ -22,19 +22,19 @@ The silk organza was pre-washed in a 15 minutes programme and silk specific soap
 
 _Figure 2: View from beige paper-silk prepared for in-situ polymerization_
 
-_Step 2: Add Pyrrole (monomer)_
+**Step 2: Add Pyrrole (monomer)**
 
 The silk was added to a stirrer (I used a small ice cream maker to achieve the stirring). While stirring the fabric in 1.2L water I added 5mL of Pyrrole using a syringe. The fabric was stirred then for about 15 minutes.
 
-_Step 3: Add Iron (III) Chloride (oxydizing agent)_
+**Step 3: Add Iron (III) Chloride (oxydizing agent)**
 
 I measured 10g of Iron (III) Chloride, and stirred it into the mixture. The fabric was then stirred for 60 minutes. 
 
-_Step 4: Finish_
+**Step 4: Finish**
 
 I removed the fabric and thoroughly rinsed it until the water was clear.
 
-_Step 5: Intermediate assessment of electrical resistance
+**Step 5: Intermediate assessment of electrical resistance**
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample4_polymerised_fig3.jpg)
 
