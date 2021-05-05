@@ -54,16 +54,16 @@ To create the fold pattern I used the technique of Arashi-shibori, which is a sh
 
 ### Measurement set-up
 
-For measuring the changesin R, two probes were attached to the sample approximately 15cm apart.
+For measuring the changes in R, two probes were attached to the sample approximately 10cm apart in relaxed state. The sample was unfolded and lightly stretched twice, as is shown in the video.
 
 [![Sample 4, polymerised](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample4_polymerised_snapshot.jpg)](https://vimeo.com/manage/videos/544970716 "Sample 4 - Click to Watch!")
 
-Figure 9: Testing the polymerised sensor(click image to access video)
+Figure 9: Testing the polymerised sensor (click image to access video)
 
-## Results
+## Results and discussion
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample4.jpg)
 
-Figure 10: Electrical resistance results over time (@berit: this is not the correct plot - to change)
+Figure 10: Electrical resistance results over time
 
-## Discussion
+Figure 10 shows the change in resistance over the two stretch movements. Unfolding and then stretching increases the resistance lightly. Although the two stretch movements can be identified in the plot, the variation in the change itself is small with a considerable amount of noise impact.
