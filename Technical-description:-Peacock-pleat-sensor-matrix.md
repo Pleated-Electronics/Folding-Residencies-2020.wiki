@@ -8,7 +8,7 @@ Each layer has dimensions of 90 x 150mm.
 
 _Figure 1: Pleated peacock pressure sensor matrix, 90 x 150mm (unfolded)_
 
-![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_structure_illustrations/sample2_pleated_matrix.jpg)
+![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/cf6f67510c88bde2011cccba98b3c151e35b7878/figures_structure_illustrations/Sample2_pleated_matrix_sensor_layout.jpg)
 
 _Figure 2: Vizualisation of the sensor layout within the pleated sensor matrix_
 
