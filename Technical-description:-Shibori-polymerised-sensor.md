@@ -20,7 +20,7 @@ The silk organza was pre-washed with a 15 minute programme and silk-specific soa
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample4_polymerised_fig2.jpg)
 
-_Figure 2: View from beige paper-silk prepared for in-situ polymerization_
+_Figure 2: View of beige paper-silk prepared for in-situ polymerization_
 
 **Step 2: Add Pyrrole (monomer)**
 
@@ -40,7 +40,7 @@ I removed the fabric and thoroughly rinsed it until the water was clear.
 
 _Figure 3: Measuring polymerized paper-silk after first (11.5 MOhms) and second processes (from 414 to 210 kOhms)_
 
-After polymerizing and drying the fabric, I assessed electrical resistance using a multimeter. Due to a high resistance in the range of MΩ after just one polymerization cycle, I decided to repeat step 1 to 4. After a second cycle of polymerization, the resistance dropped to ranges of kΩ.
+After polymerizing and drying the fabric, I assessed its electrical resistance using a multimeter. Due to a high resistance in the range of MΩ after just one polymerization cycle, I decided to repeat step 1 to 4. After a second cycle of polymerization, the resistance dropped to ranges of kΩ.
 
 ### Arashi-shibori
 
