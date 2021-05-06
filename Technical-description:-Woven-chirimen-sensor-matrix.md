@@ -42,7 +42,7 @@ The weft is woven using a combination of S- & Z-twist chirimen. Three rows are w
 ### The Structure
 Shafts 1-12 use a stitched, triple-layer, 4-end satin weave, which results in a densely-packed single cloth. Shafts 13-24 use a non-stitched, triple-layer 4-end sateen weave, which results in three independent layers of cloth that form a vertical tube as the cloth is woven.
 
-![technical illustration of woven structure](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_structure_illustrations/Chirimen%20sensor%20matrix%20-%20technical%20visualisation.jpg)
+![technical illustration of woven structure](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/db0f6f44af3893aaf18fce7565b87fcba1115dc8/figures_structure_illustrations/Sample1_woven_sensor_matrix_technical_illustration.jpg)
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_woven_fig6.jpg)
 
