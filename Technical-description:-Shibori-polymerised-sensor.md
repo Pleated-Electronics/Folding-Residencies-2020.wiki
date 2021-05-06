@@ -8,7 +8,7 @@ _Figure 1: Shibori pressure sensor_
 
 ### The Material
 
-Some shibori tying techniques can be used to create textured surfaces on silk and synthetic fabrics. Here I faced the challenge of first rendering a silk organza (with a paper-like touch) electrically conductive with in situ-polymerization. This process happened before the actual shibori folding as water involved during the first phase (polymerization) would cancel any impermanent fold on silk. 
+Some shibori tying techniques can be used to create textured surfaces on silk and synthetic fabrics. Here I faced the challenge of first rendering a silk organza (with a paper-like touch) electrically conductive with in-situ polymerization. This process happened before the actual shibori folding, as water involved during the first phase (polymerization) would cancel any impermanent fold on silk. 
 
 ### The Set-up
 
@@ -16,7 +16,7 @@ Some shibori tying techniques can be used to create textured surfaces on silk an
 
 **Step 1: Prepare silk**
 
-The silk organza was pre-washed in a 15 minutes programme and silk specific soap in a washing machine, to wash out residues of grease. The washing softened the fabric and prepared for a better uptake of the polymerization process. The silk was then subsequently submerged in water for a few minutes.
+The silk organza was pre-washed with a 15 minute programme and silk-specific soap in a washing machine to remove residues of grease. The washing softened the fabric and prepared it for a better uptake of the polymerization process. The silk was then subsequently submerged in water for a few minutes.
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample4_polymerised_fig2.jpg)
 
