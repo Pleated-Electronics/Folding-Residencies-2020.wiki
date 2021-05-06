@@ -9,7 +9,7 @@ _Figure 1: A completed woven chirimen sensor matrix_
 
 
 
-![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_structure_illustrations/Sample1_woven_matrix.jpg)
+![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/cf6f67510c88bde2011cccba98b3c151e35b7878/figures_structure_illustrations/Sample1_woven_matrix_sensor_layout.jpg)
 
 _Figure 2: Vizualisation of the sensor layout within the chirimen sensor matrix_
 
