@@ -38,6 +38,9 @@ Step 2.a: Peacock Pleat pattern
 The Peacock pleat is a V-shape fold (P. Jackson, 2011) in which valley and mountain folds alternate in a zigzag structure, similarly to the chevron/miura pleat but differentiating in the proportions of the vertical folds. The result is a pleated structure with rows of V-folds in opposite directions.
 A paper mould of the same dimensions as the layers is created with two pieces of elephant hide paper. A peacock pleating pattern is drawn (Figure 5) on both pieces of paper and scored to then be folded.
 
+![]([chevron_peacock.pdf](https://github.com/Pleated-Electronics/Folding-Residencies-2020/files/6444531/chevron_peacock.pdf))
+
+_Figure 5: Diagram of Peacock pleat pattern
 
 
 Step 3: Steaming of the sample
