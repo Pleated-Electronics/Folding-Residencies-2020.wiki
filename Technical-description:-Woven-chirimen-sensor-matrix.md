@@ -65,7 +65,7 @@ _Figure 8: Chirimen sensor matrices being added to the finishing bath_
 
 The chirimen sensor matrix was connected to six connection points along the top layer and six connection points along the bottom layer, allowing for a total of 36 sensors to be tested simultaneously. Each top layer connection was fed into a separate digital pin of an Arduino Uno, and each bottom layer connection was fed into a separate analogue pin.
 
-To gain an initial understanding of the general performance of the sample and to determine the collective responses of the connected 36 sensors, the sensor matrix was pressed with one finger in three points, diagonally crossing the sample (see Fig.9). Figure 10 shows the sensing points with the most distinct responses, demonstrating a clear separation between the three pressure areas. The proximity of the sensors to each other indicated a relational effect, resulting in a high-resolution reading. 
+To gain an initial understanding of the general performance of the sample and to determine the collective responses of the connected 36 sensors, the sensor matrix was pressed with one finger in three points, diagonally crossing the sample (see Fig.9). 
 
 [![Sample 1, woven](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample1_woven_snapshot.jpg)](https://vimeo.com/manage/videos/541209759 "Sample 1 - Click to Watch!")
 
@@ -77,15 +77,7 @@ Figure 10: Static results from testing the chirimen sensor matrix
 
 ### Results and Discussion
 
-All three pressure points are distinguishable, as seen in Figure 10. (are they??? give more info...)
-
-Pressure point 1 activated sensors **x, x, x, and x**. Pressure point 2 activated sensors **x, x, x,** and pressure point 3 activated sensors **x, x, x. **
-The measurements (at this point) can only indicate trends, as the inherently varying differences in electrical resistance of the textile were not compensated with hardware or data processing.
+Figure 10 shows the sensing points with the most distinct responses, demonstrating a clear separation between the three pressure areas. The proximity of the sensors to each other indicated a relational effect, resulting in a high-resolution reading. 
 
 There are a number of sensors not reacting at all, notably close to the edges and corners of the sample. This may be attributed to the small size of the textile swatch and resulting inconsistencies in the finishing process. Other sensors did not react with sufficient difference in R. This may be resolved by changing the second (constant) resistor value in the voltage divider circuit.
-
-### Discussion
-
-_discuss the results:_
-_textile results, sensor results, movement results,..._
 
