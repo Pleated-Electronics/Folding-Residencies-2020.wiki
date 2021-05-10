@@ -4,7 +4,7 @@ In-situ polymerization is a Do-It-Yourself technique with which textiles and por
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample4_polymerised_fig1.jpg)
 
-_Figure 1: Shibori pressure sensor_
+_Figure 1: Shibori pressure and stretch sensor sensor_
 
 ### The Material
 
