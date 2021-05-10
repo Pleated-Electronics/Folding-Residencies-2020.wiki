@@ -58,12 +58,12 @@ For measuring the changes in R, two probes were attached to the sample approxima
 
 [![Sample 4, polymerised](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample4_polymerised_snapshot.jpg)](https://vimeo.com/manage/videos/544970716 "Sample 4 - Click to Watch!")
 
-Figure 9: Testing the polymerised sensor (click image to access video)
+Figure 5: Testing the polymerised sensor (click image to access video)
 
 ## Results
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample4.jpg)
 
-Figure 10: Electrical resistance results over time
+Figure 6: Electrical resistance results over time
 
-Figure 10 shows the change in resistance over the two stretch movements. Unfolding and then stretching increases the resistance lightly. Although the two stretch movements can be identified in the plot, the variation in the change itself is small with a considerable amount of noise impact.
+Figure 6 shows the change in resistance over the two stretch movements. Unfolding and then stretching increases the resistance lightly. Although the two stretch movements can be identified in the plot, the variation in the change itself is small with a considerable amount of noise impact.
