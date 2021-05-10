@@ -71,7 +71,7 @@ To gain an initial understanding of the general performance of the sample and to
 
 Figure 9: Testing the chirimen sensor matrix (click image to access video)
 
-![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample1.jpg)
+![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample1.jpg) 
 
 Figure 10: Static results from testing the chirimen sensor matrix
 
