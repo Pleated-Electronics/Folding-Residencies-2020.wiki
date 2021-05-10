@@ -20,13 +20,11 @@ _Figure 2: Vizualisation of the sensor layout within the pleated sensor matrix_
 
 [Shieldex® Techniktex P130+B](https://statex.de/wp-content/uploads/2020/03/ShieldexTechniktexP130B_V.10.pdf) was used for the electrodes on the top and bottom layer. [EeonTex™ LTT-SLPA](https://www.digikey.be/htmldatasheets/production/2077018/0/0/1/eeontex-ltt-slpa.html) was used for the piezoresistive middle layer.
 
-_Figure 3: Berit adds_
-
 ### Process
 
 ![](https://github.com/Pleated-Electronics/Folding-Residencies-2020/blob/main/figures_making/Sample1_pleated_fig4.jpg)
 
-_Figure 4: Steps of pleating_
+_Figure 3: Steps of pleating_
 
 Step 1: Conductive matrix positioning
 Stripes of conductive material (Shieldex® Techniktex P130+B) are bonded vertically  on one layer of paper silk and horizontally on another.The bonding agent (bondaweb) is first applied to the conductive strips which are then placed on each of the silk layers for 30 seconds at 180°C in a heat press.
@@ -39,7 +37,7 @@ The Peacock pleat is a V-shape fold (P. Jackson, 2011) in which valley and mount
 A paper mould of the same dimensions as the layers is created with two pieces of elephant hide paper. A peacock pleating pattern is drawn on both pieces of paper and scored to then be folded.
 
 ![chevron_peacock](https://user-images.githubusercontent.com/82878870/117529735-188f4400-afd1-11eb-92fe-72b9032e7b38.jpg)
-Figure 5: Diagram of Peacock pleating pattern
+Figure 4: Diagram of Peacock pleating pattern
 
 
 Step 3: Steaming of the sample
@@ -52,24 +50,21 @@ The folds should hold the three layers together, enabling the functionality of t
 ## Measurements
 
 
-
-
-
 ### Measurement set-up
 
 [![Sample 1, woven](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/videos_measurements/videos_measurements_snapshots/sample2_pleated_snapshot.jpg)](https://vimeo.com/manage/videos/544970536 "Sample 2 - Click to Watch!")
 
-Figure 9: Testing the pleated sensor matrix (click image to access video)
+Figure 5: Testing the pleated sensor matrix (click image to access video)
 
-To gain an initial understanding of the functionality of the pleated sensor matrix, the nine pressure points were connected to an Arduino Uno microcontroller using a matrix circuit (see https://www.kobakant.at/DIY/?p=7943). To activate pressure reading, the sample was pulled out and pushed back three times, focusing one move on the top, one in the middle, and one on the bottom. This is shown in the Figure 9. Difference in pressure (and therefore electrical resistance) was recorded as raw data coming from the analog pins of the microcontroller, varying in numbers between 0 and 1023. As the aim of this measurement was to gain a first understanding, no further circuit modification or data processing was done.
+To gain an initial understanding of the functionality of the pleated sensor matrix, the nine pressure points were connected to an Arduino Uno microcontroller using a matrix circuit (see https://www.kobakant.at/DIY/?p=7943). To activate pressure reading, the sample was pulled out and pushed back three times, focusing one move on the top, one in the middle, and one on the bottom. This is shown in the Figure 5. Difference in pressure (and therefore electrical resistance) was recorded as raw data coming from the analog pins of the microcontroller, varying in numbers between 0 and 1023. As the aim of this measurement was to gain a first understanding, no further circuit modification or data processing was done.
 
 ## Results
 
 ![](https://raw.githubusercontent.com/Pleated-Electronics/Folding-Residencies-2020/main/figures_R_measurements/static/sample2.jpg)
 
-Figure 10: Static results from testing the pleated sensor matrix
+Figure 6: Static results from testing the pleated sensor matrix
 
-## Discussion
+Results of measurements are shown in Figure 6, demonstrating high responsiveness and repeatability for all sensing points. 
 
 
 
